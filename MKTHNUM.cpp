@@ -1,7 +1,7 @@
 /*
 USER: zobayer
 TASK: MKTHNUM
-ALGO: segment T, merge sort
+ALGO: segment tree, merge sort
 */
 
 #define _CRT_SECURE_NO_WARNINGS 1

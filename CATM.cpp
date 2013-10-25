@@ -1,7 +1,7 @@
 /*
 USER: zobayer
 TASK: CATM
-ALGO: geometro
+ALGO: geometry
 */
 
 #include <cstdio>
