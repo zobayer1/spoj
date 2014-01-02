@@ -42,7 +42,7 @@ int main() {
 				add(a, a);
 			}
 		}
-		printf("%llu\n", ans);
+		printf("%lld\n", ans);
 	}
 	return 0;
 }
