@@ -1,3 +1,9 @@
+/*
+USER: zobayer
+TASK: POLCONST
+ALGO: constructible polygon, math
+*/
+
 #include <cstdio>
 
 const int MAX = 1000001;

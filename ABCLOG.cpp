@@ -1,3 +1,9 @@
+/*
+USER: zobayer
+TASK: ABCLOG
+ALGO: bit manipulation, ad-hoc
+*/
+
 #include <cstdio>
 
 int main() {
