@@ -1,7 +1,7 @@
 /*
 USER: zobayer
 TASK: SUMFOUR
-ALGO: sorting, subset partition
+ALGO: sorting, subset generation
 */
 
 #include <ios>
